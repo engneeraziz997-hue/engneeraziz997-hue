@@ -2,128 +2,278 @@
 
 مهندس برمجيات | تطوير الأنظمة الخلفية | هندسة الذكاء الاصطناعي
 
-أعمل على تطوير الأنظمة البرمجية وبناء تطبيقات مدعومة بالذكاء الاصطناعي، مع التركيز على تطوير الأنظمة الخلفية (Backend)، والوكلاء الذكيين (AI Agents)، وأتمتة العمليات، وتكامل واجهات البرمجة (APIs).
+أهتم بهندسة البرمجيات وتطوير الأنظمة والتطبيقات الذكية، مع التركيز على تطوير الأنظمة الخلفية (Backend Development)، وهندسة الذكاء الاصطناعي (AI Engineering)، وبناء الوكلاء الذكيين (AI Agents)، وأتمتة العمليات وتكامل الأنظمة.
 
-أهتم بتصميم حلول تقنية عملية تعالج مشكلات حقيقية، وتحويل الأفكار إلى تطبيقات وأنظمة قابلة للتطوير والاستخدام.
+أعمل على تصميم وتطوير حلول برمجية تجمع بين هندسة البرمجيات والذكاء الاصطناعي، بدءاً من تحليل المتطلبات وتصميم قواعد البيانات وواجهات البرمجة (APIs)، وصولاً إلى بناء التطبيقات والأنظمة الذكية القابلة للتطوير والتكامل.
+
+أؤمن بأن الهندسة البرمجية الحقيقية لا تقتصر على كتابة الأكواد، بل تبدأ بفهم المشكلة، وتحليلها، وتصميم الحل المناسب، ثم تحويله إلى منتج تقني عملي وموثوق.
 
 ---
 
-🚀 المهارات التقنية
+🚀 المهارات التقنية (Technical Skills)
 
-لغات البرمجة
+1. لغات البرمجة (Programming Languages)
 
 - Python
+- C
+- C++
+- C#
 - PHP
-- JavaScript
+- JavaScript (ES6+)
 - SQL
+
+2. تطوير الويب (Web Development)
+
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Web Design
+- RESTful APIs
+- JSON
+- أساسيات تصميم واجهات المستخدم وتجربة المستخدم (UI/UX)
+
+3. أطر العمل والمكتبات (Frameworks & Libraries)
 
 تطوير الأنظمة الخلفية (Backend Development)
 
 - FastAPI
-- RESTful APIs
-- Authentication & Authorization
-- تصميم الأنظمة الخلفية
-- تكامل واجهات البرمجة (API Integration)
+- Flask
+- Node.js
+- Express.js
 
-هندسة الذكاء الاصطناعي (AI Engineering)
+تطوير الواجهات الأمامية (Frontend Development)
+
+- React.js
+- Tailwind CSS
+- Bootstrap
+- jQuery
+
+الذكاء الاصطناعي وتعلم الآلة (AI & Machine Learning)
 
 - LangChain
 - LangGraph
-- AI Agents
-- Retrieval-Augmented Generation (RAG)
-- Machine Learning
-- Natural Language Processing (NLP)
+- Scikit-learn
+- Pandas
+- NumPy
 
-قواعد البيانات
+4. هندسة الذكاء الاصطناعي (AI Engineering)
+
+- AI Agents
+- Multi-Agent Systems
+- Retrieval-Augmented Generation (RAG)
+- Large Language Models (LLMs)
+- Tool Calling
+- Prompt Engineering
+- Natural Language Processing (NLP)
+- Machine Learning
+
+5. قواعد البيانات (Databases)
 
 - PostgreSQL
 - MySQL
 - MongoDB
 - SQLite
+- Redis
 
-الأتمتة والأدوات
+6. الأتمتة والتكامل (Automation & Integration)
 
 - n8n
+- API Integration
+- Webhooks
+- WhatsApp Cloud API
+- Workflow Automation
+
+7. أدوات التطوير (Development Tools)
+
 - Git & GitHub
 - Docker
 - Postman
+- Visual Studio Code
+- Visual Studio
+- Jupyter Notebook
+
+8. مفاهيم هندسة البرمجيات (Software Engineering)
+
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- Clean Code
+- REST API Design
+- Database Design
+- Software Architecture
+- Authentication & Authorization
+- Testing & Debugging
 
 ---
 
-🧠 مجالات الاهتمام والتخصص
+🛠️ التقنيات والأدوات (Tech Stack)
+
+لغات البرمجة
+
+"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+"C" (https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+"C++" (https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+"CSharp" (https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+"PHP" (https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+"SQL" (https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+
+تطوير الواجهات الأمامية
+
+"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+"React" (https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+"Tailwind CSS" (https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+"Bootstrap" (https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+تطوير الأنظمة الخلفية
+
+"FastAPI" (https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+"Flask" (https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+"Node.js" (https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+"Express.js" (https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+
+هندسة الذكاء الاصطناعي
+
+"LangChain" (https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+"LangGraph" (https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+"Scikit Learn" (https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+"Pandas" (https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+"NumPy" (https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+قواعد البيانات
+
+"PostgreSQL" (https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+"MySQL" (https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+"MongoDB" (https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+"SQLite" (https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+"Redis" (https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+الأتمتة وأدوات التطوير
+
+"n8n" (https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+"Docker" (https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+"Postman" (https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+---
+
+🧠 مجالات الاهتمام والتخصص (Areas of Expertise)
 
 - بناء وتطوير وكلاء الذكاء الاصطناعي (AI Agents).
-- تطوير تطبيقات الذكاء الاصطناعي باستخدام نماذج اللغة الكبيرة (LLMs).
-- تصميم وتطوير الأنظمة الخلفية وواجهات REST APIs.
+- تصميم الأنظمة متعددة الوكلاء (Multi-Agent Systems).
+- تطوير تطبيقات الذكاء الاصطناعي باستخدام النماذج اللغوية الكبيرة (LLMs).
 - بناء أنظمة الاسترجاع المعزز بالتوليد (RAG).
-- دمج نماذج الذكاء الاصطناعي مع الأدوات والأنظمة الخارجية.
+- تطوير الأنظمة الخلفية وواجهات REST APIs.
+- دمج نماذج الذكاء الاصطناعي مع الأدوات والخدمات الخارجية.
 - أتمتة العمليات التجارية باستخدام n8n وواجهات API.
-- تصميم قواعد البيانات وتطوير التطبيقات المعتمدة عليها.
+- تصميم قواعد البيانات وتطوير الأنظمة المعتمدة عليها.
+- معالجة البيانات وتطوير نماذج تعلم الآلة (Machine Learning).
 
 ---
 
-💻 أبرز المشاريع
+💻 أبرز المشاريع (Featured Projects)
 
-مشاريع الذكاء الاصطناعي والتطبيقات الذكية
+أعمل على تطوير مجموعة من المشاريع التطبيقية في مجالات هندسة البرمجيات والذكاء الاصطناعي وتعلم الآلة.
 
-1. "DentNexa" (https://github.com/engneeraziz997-hue/DentNexa)
+🤖 مشاريع الذكاء الاصطناعي والأنظمة الذكية
 
-مشروع في مجال أنظمة العيادات، يركز على توظيف الذكاء الاصطناعي في تطوير الخدمات والعمليات الطبية.
+1. DentNexa
 
-2. "Smart Medical Receptionist" (https://github.com/engneeraziz997-hue/smart_medical_receptionist)
+مشروع في مجال أنظمة العيادات، يركز على توظيف التقنيات الذكية في تطوير الخدمات والعمليات الطبية.
 
-مشروع مساعد استقبال طبي ذكي يهدف إلى تحسين تجربة التواصل مع المرضى.
+المجال: الأنظمة الطبية والذكاء الاصطناعي.
 
-3. "AI Agent Personal Assistant" (https://github.com/engneeraziz997-hue/aiagent-personal-assistant)
+"عرض المشروع على GitHub" (https://github.com/engneeraziz997-hue/DentNexa)
 
-مشروع مساعد شخصي يعتمد على تقنيات الذكاء الاصطناعي.
+2. Smart Medical Receptionist
 
-4. "WhatsApp AI Agent Chatbot" (https://github.com/engneeraziz997-hue/whatsapp-ai-agent-chatbot)
+مشروع مساعد استقبال طبي ذكي يهدف إلى تحسين تجربة التواصل مع المرضى وتطوير خدمات الاستقبال الطبي.
 
-مشروع روبوت محادثة ذكي يستكشف دمج وكلاء الذكاء الاصطناعي مع WhatsApp.
+المجال: AI Assistants والأنظمة الطبية.
 
-مشاريع تطوير البرمجيات والأنظمة الخلفية
+"عرض المشروع على GitHub" (https://github.com/engneeraziz997-hue/smart_medical_receptionist)
 
-5. "Hospital Booking" (https://github.com/engneeraziz997-hue/hospitalbooking)
+3. AI Agent Personal Assistant
+
+مشروع مساعد شخصي يعتمد على تقنيات الذكاء الاصطناعي لتقديم خدمات المساعدة الذكية.
+
+المجال: AI Agents والمساعدات الذكية.
+
+"عرض المشروع على GitHub" (https://github.com/engneeraziz997-hue/aiagent-personal-assistant)
+
+4. WhatsApp AI Agent Chatbot
+
+مشروع يستكشف دمج وكلاء الذكاء الاصطناعي مع WhatsApp لبناء تجارب تواصل وتفاعل ذكية.
+
+المجال: AI Agents وAPI Integration.
+
+"عرض المشروع على GitHub" (https://github.com/engneeraziz997-hue/whatsapp-ai-agent-chatbot)
+
+⚙️ مشاريع تطوير البرمجيات والأنظمة
+
+5. Hospital Booking
 
 مشروع لإدارة المستشفيات وتنظيم عمليات الحجز والخدمات المرتبطة بها.
 
-6. "DataCleanX Studio" (https://github.com/engneeraziz997-hue/DataCleanX-Studio)
+المجال: Backend Development وإدارة الأنظمة الطبية.
+
+"عرض المشروع على GitHub" (https://github.com/engneeraziz997-hue/hospitalbooking)
+
+6. DataCleanX Studio
 
 مشروع لمعالجة البيانات وتنظيفها وتنظيمها.
 
-مشاريع تعلم الآلة
+المجال: Data Processing ومعالجة البيانات.
 
-7. "Random Forest" (https://github.com/engneeraziz997-hue/-Random-Forest)
+"عرض المشروع على GitHub" (https://github.com/engneeraziz997-hue/DataCleanX-Studio)
 
-مشروع تطبيقي لاستكشاف خوارزمية Random Forest في مجال تعلم الآلة.
+📊 مشاريع تعلم الآلة (Machine Learning)
 
----
+7. Random Forest
 
-📚 أعمل حالياً على تطوير مهاراتي في
+مشروع تطبيقي لاستكشاف وتطبيق خوارزمية Random Forest في مجال تعلم الآلة.
 
-- هندسة Python وتطوير الأنظمة الخلفية المتقدمة.
-- بناء وكلاء ذكاء اصطناعي باستخدام LangGraph.
-- تصميم أنظمة RAG وتقييم جودة نتائجها.
-- تصميم قواعد البيانات وتحسين الأداء.
-- الاختبارات البرمجية وضمان الجودة.
-- Docker والنشر وإدارة التطبيقات.
-- أتمتة العمليات وتكامل الأنظمة.
+المجال: Machine Learning والخوارزميات التنبؤية.
+
+"عرض المشروع على GitHub" (https://github.com/engneeraziz997-hue/-Random-Forest)
 
 ---
 
-🎯 رؤيتي الهندسية
+📚 التطوير المستمر (Currently Learning & Improving)
 
-أؤمن بأن قيمة البرمجة لا تكمن في كتابة الكود فقط، بل في القدرة على فهم المشكلات وتحليلها وتصميم حلول تقنية موثوقة وقابلة للتطوير.
+أعمل باستمرار على تطوير مهاراتي الهندسية والتقنية في المجالات التالية:
 
-أسعى إلى الجمع بين هندسة البرمجيات والذكاء الاصطناعي لبناء منتجات تقنية ذات قيمة عملية وتجارية.
+- تطوير تطبيقات Python والأنظمة الخلفية المتقدمة.
+- بناء وكلاء ذكاء اصطناعي باستخدام LangChain وLangGraph.
+- تصميم أنظمة RAG وتحسين جودة الاسترجاع والإجابات.
+- تطوير تطبيقات تعتمد على النماذج اللغوية الكبيرة (LLMs).
+- تصميم قواعد البيانات وتحسين الاستعلامات والأداء.
+- تطبيق الاختبارات البرمجية وضمان جودة البرمجيات.
+- استخدام Docker وإعداد بيئات تشغيل التطبيقات ونشرها.
+- تطوير أنظمة متكاملة باستخدام REST APIs وWebhooks.
+- أتمتة العمليات وتكامل الخدمات والأنظمة باستخدام n8n.
 
 ---
 
-📫 تواصل معي
+🎯 رؤيتي الهندسية (Engineering Vision)
+
+أؤمن بأن قيمة الهندسة البرمجية تكمن في القدرة على تحويل المشكلات والتحديات إلى حلول تقنية عملية وموثوقة.
+
+أسعى إلى الجمع بين هندسة البرمجيات والذكاء الاصطناعي لبناء أنظمة ذكية قابلة للتطوير، وتطبيقات تقدم قيمة حقيقية للأفراد والشركات.
+
+هدفي هو تطوير منتجات تقنية تجمع بين جودة التصميم الهندسي، وكفاءة التنفيذ، وقابلية التوسع، والاستفادة الفعلية من التقنيات الحديثة.
+
+---
+
+📫 تواصل معي (Connect With Me)
 
 - GitHub: "@engneeraziz997-hue" (https://github.com/engneeraziz997-hue)
 
 ---
 
-أبني حلولاً برمجية عملية تجمع بين هندسة الأنظمة الخلفية والذكاء الاصطناعي.
+<p align="center">
+  <b>أبني حلولاً برمجية عملية تجمع بين هندسة الأنظمة الخلفية والذكاء الاصطناعي.</b>
+</p><p align="center">
+  <i>Engineering Ideas Into Intelligent Solutions.</i>
+</p>
