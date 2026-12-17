@@ -1,264 +1,129 @@
-👋 مرحبًا، أنا عبدالعزيز
+مرحباً، أنا عبدالعزيز الزمر 👋
 
-🤖 مهندس ذكاء اصطناعي | AI Engineer
+مهندس برمجيات | تطوير الأنظمة الخلفية | هندسة الذكاء الاصطناعي
 
-مهندس ذكاء اصطناعي ومطور برمجيات أركز على بناء تطبيقات وأنظمة الذكاء الاصطناعي العملية، مع اهتمام خاص بـ LLMs، RAG، AI Agents، Machine Learning، Deep Learning وNLP، وربطها بتطبيقات الويب والـBackend والأتمتة.
+أعمل على تطوير الأنظمة البرمجية وبناء تطبيقات مدعومة بالذكاء الاصطناعي، مع التركيز على تطوير الأنظمة الخلفية (Backend)، والوكلاء الذكيين (AI Agents)، وأتمتة العمليات، وتكامل واجهات البرمجة (APIs).
 
+أهتم بتصميم حلول تقنية عملية تعالج مشكلات حقيقية، وتحويل الأفكار إلى تطبيقات وأنظمة قابلة للتطوير والاستخدام.
 
+---
 
-🧠 مجالات اهتمامي
+🚀 المهارات التقنية
 
-- 🤖 هندسة الذكاء الاصطناعي — AI Engineering
-- 📊 تعلم الآلة — Machine Learning
-- 🧠 التعلم العميق — Deep Learning
-- 🗣️ معالجة اللغة الطبيعية — NLP
-- 🧩 نماذج اللغة الكبيرة — LLMs
-- 📚 RAG وVector Search
-- 🤖 AI Agents وAgentic AI
-- 👥 Multi-Agent Systems
-- ⚙️ Backend Development
-- 🌐 Web Development
-- 🔄 AI Automation
+لغات البرمجة
 
+- Python
+- PHP
+- JavaScript
+- SQL
 
+تطوير الأنظمة الخلفية (Backend Development)
 
-🚀 المشاريع
+- FastAPI
+- RESTful APIs
+- Authentication & Authorization
+- تصميم الأنظمة الخلفية
+- تكامل واجهات البرمجة (API Integration)
 
-🤖 وكيل ذكاء اصطناعي لخدمة العملاء
-
-نظام AI Agent للتعامل مع العملاء وفهم طلباتهم والوصول إلى بيانات النظام واستخدام الأدوات لتنفيذ العمليات الفعلية.
-
-✨ المميزات
-
-- فهم رسائل المستخدم
-- إدارة المحادثة والذاكرة
-- الوصول إلى CRM
-- استخدام الأدوات وAPIs
-- التحقق من المواعيد
-- تنفيذ الحجوزات
-- التكامل مع قواعد البيانات
-- تنفيذ Workflows متعددة الخطوات
-
-🛠️ التقنيات
-
-"Python" "FastAPI" "LangChain" "LangGraph" "PostgreSQL" "Redis" "WhatsApp API"
-
-
-
-🧠 Agentic RAG Personal Assistant
-
-مساعد ذكاء اصطناعي يجمع بين LLMs وRAG وAI Agents للوصول إلى قاعدة معرفة خاصة والإجابة اعتمادًا على المعلومات المسترجعة.
-
-✨ المميزات
-
-- معالجة ملفات PDF
-- تقسيم المستندات
-- Embeddings
-- Vector Search
-- Retrieval
-- Context-aware Responses
-- قاعدة معرفة خاصة
-
-🛠️ التقنيات
-
-"Python" "LangChain" "OpenAI" "RAG" "FAISS/Pinecone"
-
-
-
-👥 Multi-Agent Content Creation System
-
-نظام متعدد الوكلاء لإنشاء المحتوى من خلال مجموعة من الوكلاء المتخصصين.
-
-✨ المكونات
-
-- Planner Agent
-- Research Agent
-- Writer Agent
-- Publisher Agent
-- Supervisor
-- إدارة حالة النظام
-- تنفيذ مراحل متعددة
-
-🛠️ التقنيات
-
-"Python" "LangGraph" "OpenAI" "Tavily" "FastAPI"
-
-
-
-🔎 Multi-Agent Research & Chart Generation
-
-نظام ذكاء اصطناعي للبحث وتحليل المعلومات وإنشاء الرسوم البيانية.
-
-✨ المميزات
-
-- تحليل سؤال المستخدم
-- توجيه المهمة
-- البحث باستخدام الأدوات
-- تحليل البيانات
-- تنفيذ Python
-- إنشاء الرسوم البيانية
-
-🛠️ التقنيات
-
-"Python" "LangGraph" "Tavily" "DuckDuckGo" "PythonREPL" "Matplotlib"
-
-
-
-🧠 نماذج Machine Learning وNLP
-
-مشاريع تدريب وتجربة نماذج تعلم الآلة والتعلم العميق ومعالجة اللغة الطبيعية.
-
-✨ المجالات
-
-- تصنيف البيانات
-- NLP
-- Text Classification
-- Sentiment Analysis
-- Fine-Tuning
-- Transformers
-- Model Evaluation
-
-🛠️ التقنيات
-
-"Python" "Scikit-learn" "PyTorch" "Transformers" "Hugging Face" "Pandas" "NumPy"
-
-
-
-🏥 نظام إدارة عيادة
-
-نظام ويب لإدارة عمليات العيادة، مع إدارة المرضى والأطباء والمواعيد والبيانات وربط النظام بقاعدة البيانات.
-
-🛠️ التقنيات
-
-"PHP" "PDO" "MySQL" "HTML" "CSS" "JavaScript"
-
-
-
-🏨 نظام إدارة المستشفى
-
-تطبيق لإدارة المستخدمين والمرضى والأطباء والغرف والمواعيد والفواتير.
-
-🛠️ التقنيات
-
-"C++" "OOP" "CRUD" "Database Design"
-
-
-
-💻 المهارات التقنية
-
-🤖 الذكاء الاصطناعي
-
-- AI Engineering
-- Machine Learning
-- Deep Learning
-- NLP
-- LLMs
-- RAG
-- AI Agents
-- Agentic Workflows
-- Multi-Agent Systems
-- Fine-Tuning
-- Embeddings
-- Vector Search
-- Tool Calling
-
-🧠 AI Frameworks
+هندسة الذكاء الاصطناعي (AI Engineering)
 
 - LangChain
 - LangGraph
-- Transformers
-- Hugging Face
-- PyTorch
-- Scikit-learn
+- AI Agents
+- Retrieval-Augmented Generation (RAG)
+- Machine Learning
+- Natural Language Processing (NLP)
 
-⚙️ Backend
+قواعد البيانات
 
-- Python
-- FastAPI
-- REST APIs
 - PostgreSQL
 - MySQL
-- SQLAlchemy
-- Alembic
-- Redis
-- Webhooks
+- MongoDB
+- SQLite
 
-🌐 Web Development
-
-- HTML5
-- CSS3
-- JavaScript
-- React
-- Vite
-- PHP
-
-🔄 Automation & DevOps
+الأتمتة والأدوات
 
 - n8n
+- Git & GitHub
 - Docker
-- Docker Compose
-- Git
-- GitHub
-- CI/CD
+- Postman
 
+---
 
+🧠 مجالات الاهتمام والتخصص
 
-🛠️ التقنيات
+- بناء وتطوير وكلاء الذكاء الاصطناعي (AI Agents).
+- تطوير تطبيقات الذكاء الاصطناعي باستخدام نماذج اللغة الكبيرة (LLMs).
+- تصميم وتطوير الأنظمة الخلفية وواجهات REST APIs.
+- بناء أنظمة الاسترجاع المعزز بالتوليد (RAG).
+- دمج نماذج الذكاء الاصطناعي مع الأدوات والأنظمة الخارجية.
+- أتمتة العمليات التجارية باستخدام n8n وواجهات API.
+- تصميم قواعد البيانات وتطوير التطبيقات المعتمدة عليها.
 
-Python        ████████████████████
-AI / LLM      ████████████████████
-LangChain     ███████████████████
-LangGraph     ███████████████████
-RAG           ██████████████████
-FastAPI       █████████████████
-PostgreSQL    ████████████████
-PyTorch       ███████████████
-React         █████████████
-Docker        ████████████
-n8n           ███████████
+---
 
+💻 أبرز المشاريع
 
+مشاريع الذكاء الاصطناعي والتطبيقات الذكية
 
-🏗️ ما أركز عليه حاليًا
+1. "DentNexa" (https://github.com/engneeraziz997-hue/DentNexa)
 
-أركز على الانتقال من بناء مشاريع وتجارب الذكاء الاصطناعي إلى بناء أنظمة AI جاهزة للإنتاج.
+مشروع في مجال أنظمة العيادات، يركز على توظيف الذكاء الاصطناعي في تطوير الخدمات والعمليات الطبية.
 
-LLM
- ↓
-RAG
- ↓
-AI Agent
- ↓
-Tools
- ↓
-APIs
- ↓
-Database
- ↓
-Backend
- ↓
-Web Application
- ↓
-Production
+2. "Smart Medical Receptionist" (https://github.com/engneeraziz997-hue/smart_medical_receptionist)
 
+مشروع مساعد استقبال طبي ذكي يهدف إلى تحسين تجربة التواصل مع المرضى.
 
+3. "AI Agent Personal Assistant" (https://github.com/engneeraziz997-hue/aiagent-personal-assistant)
 
-🎯 هدفي
+مشروع مساعد شخصي يعتمد على تقنيات الذكاء الاصطناعي.
 
-بناء أنظمة تجمع بين:
+4. "WhatsApp AI Agent Chatbot" (https://github.com/engneeraziz997-hue/whatsapp-ai-agent-chatbot)
 
-Artificial Intelligence + Software Engineering + Backend + Web + Automation
+مشروع روبوت محادثة ذكي يستكشف دمج وكلاء الذكاء الاصطناعي مع WhatsApp.
 
-مع التركيز على تحويل الذكاء الاصطناعي إلى حلول برمجية حقيقية قابلة للاستخدام والتوسع.
+مشاريع تطوير البرمجيات والأنظمة الخلفية
 
+5. "Hospital Booking" (https://github.com/engneeraziz997-hue/hospitalbooking)
 
+مشروع لإدارة المستشفيات وتنظيم عمليات الحجز والخدمات المرتبطة بها.
 
-📫 التواصل
+6. "DataCleanX Studio" (https://github.com/engneeraziz997-hue/DataCleanX-Studio)
 
-- 🐙 GitHub: "github.com/YOUR_USERNAME"
-- 💼 LinkedIn: "YOUR_LINKEDIN"
-- 📧 Email: "YOUR_EMAIL"
+مشروع لمعالجة البيانات وتنظيفها وتنظيمها.
 
+مشاريع تعلم الآلة
 
+7. "Random Forest" (https://github.com/engneeraziz997-hue/-Random-Forest)
 
-🤖 AI Engineer | LLMs | RAG | AI Agents | ML | DL | NLP | Backend | Web | Automation
+مشروع تطبيقي لاستكشاف خوارزمية Random Forest في مجال تعلم الآلة.
+
+---
+
+📚 أعمل حالياً على تطوير مهاراتي في
+
+- هندسة Python وتطوير الأنظمة الخلفية المتقدمة.
+- بناء وكلاء ذكاء اصطناعي باستخدام LangGraph.
+- تصميم أنظمة RAG وتقييم جودة نتائجها.
+- تصميم قواعد البيانات وتحسين الأداء.
+- الاختبارات البرمجية وضمان الجودة.
+- Docker والنشر وإدارة التطبيقات.
+- أتمتة العمليات وتكامل الأنظمة.
+
+---
+
+🎯 رؤيتي الهندسية
+
+أؤمن بأن قيمة البرمجة لا تكمن في كتابة الكود فقط، بل في القدرة على فهم المشكلات وتحليلها وتصميم حلول تقنية موثوقة وقابلة للتطوير.
+
+أسعى إلى الجمع بين هندسة البرمجيات والذكاء الاصطناعي لبناء منتجات تقنية ذات قيمة عملية وتجارية.
+
+---
+
+📫 تواصل معي
+
+- GitHub: "@engneeraziz997-hue" (https://github.com/engneeraziz997-hue)
+
+---
+
+أبني حلولاً برمجية عملية تجمع بين هندسة الأنظمة الخلفية والذكاء الاصطناعي.
