@@ -37,7 +37,6 @@
 تطوير الأنظمة الخلفية (Backend Development)
 
 - FastAPI
-- Flask
 - Node.js
 - Express.js
 
